@@ -1,0 +1,4 @@
+Create a new github repository to store the simple website template. You may follow either of the following ways:  
+1. <img src="https://raw.githubusercontent.com/leungwensen/svg-icon/master/dist/svg/logos/github-icon.svg" alt="npm" width="16"> [github docs website](https://docs.github.com/en/github/getting-started-with-github/create-a-repo).
+1. <img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/git.svg" alt="npm" width="16"> [git command line](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+1. <img src="https://desktop.github.com/images/desktop-icon.svg" alt="npm" width="16"> [Github Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories)
